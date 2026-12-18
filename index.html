@@ -3,11 +3,69 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>迪卢克词条收益计算器 · Astrolabe TC</title>
-  <link rel="canonical" href="https://dawnrabbitnn.github.io/astralabe-tc-genshin/diluc-melt/">
-  <meta http-equiv="refresh" content="0; url=./diluc-melt/">
+  <meta name="theme-color" content="#faf6ed">
+  <meta name="description" content="Astrolabe TC 原神角色词条收益计算器。选择角色，按面板和配队比较攻击力、暴伤、增伤和精通的收益。">
+  <title>原神角色计算器 · Astrolabe TC</title>
+  <link rel="icon" href="assets/astrolabe.svg">
+  <link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
-  <p><a href="./diluc-melt/">打开迪卢克词条收益计算器</a></p>
+  <header>
+    <div class="wrap bar">
+      <div class="brand"><img src="assets/astrolabe.svg" width="38" height="38" alt="">Astrolabe TC</div>
+      <nav aria-label="项目链接">
+        <a href="https://github.com/DawnRabbitNN/astralabe-tc-genshin#readme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>
+          项目说明
+        </a>
+        <a href="https://github.com/DawnRabbitNN/astralabe-tc-genshin" aria-label="GitHub 仓库">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="github"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.56v-2.1c-3.25.7-3.94-1.4-3.94-1.4-.53-1.35-1.3-1.71-1.3-1.71-1.06-.73.08-.72.08-.72 1.18.08 1.8 1.2 1.8 1.2 1.04 1.8 2.73 1.28 3.4.98.1-.76.4-1.28.75-1.57-2.6-.3-5.33-1.3-5.33-5.8 0-1.28.46-2.33 1.2-3.15-.12-.3-.52-1.5.12-3.11 0 0 .99-.32 3.23 1.2a11.3 11.3 0 0 1 5.88 0c2.24-1.52 3.23-1.2 3.23-1.2.64 1.6.24 2.8.12 3.11a4.55 4.55 0 0 1 1.2 3.15c0 4.5-2.74 5.5-5.35 5.8.42.36.8 1.08.8 2.17v3.15c0 .32.2.68.8.56A11.7 11.7 0 0 0 12 .6Z"/></svg>
+          <span>GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <h1>原神角色计算器</h1>
+      <p>选择角色，比较不同配队下的词条收益</p>
+    </div>
+    <section id="characters" aria-label="角色列表"></section>
+    <noscript><a href="./diluc-melt/">打开迪卢克词条收益计算器</a>（计算需要启用 JavaScript）</noscript>
+  </main>
+
+  <footer class="wrap">
+    <div class="divider" aria-hidden="true"><span>✦</span></div>
+    <p>玩家自制 · 计算结果仅供参考</p>
+    <a href="https://github.com/DawnRabbitNN/astralabe-tc-genshin/issues">反馈与建议 ↗</a>
+  </footer>
+
+  <template id="card">
+    <article>
+      <div class="art">
+        <div class="name">
+          <span lang="en"></span>
+          <h2></h2>
+          <div class="flourish" aria-hidden="true">✦</div>
+        </div>
+        <img class="portrait" alt="">
+      </div>
+      <div class="details">
+        <div class="info">
+          <h3></h3>
+          <p></p>
+        </div>
+        <a class="enter">进入计算器
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </a>
+        <span class="pending">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6.5V12l4 2.5"/></svg>
+          开发中
+        </span>
+      </div>
+    </article>
+  </template>
+  <script src="assets/characters.js"></script>
 </body>
 </html>

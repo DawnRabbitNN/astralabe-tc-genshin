@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" fill="none" stroke="#bc904e">
+  <defs>
+    <path id="star" d="M0-11 2-2 9 0 2 2 0 11-2 2-9 0-2-2Z" fill="#bc904e" stroke="none"/>
+    <g id="map">
+      <path d="M-20 263 60 139 165 104 225 44 292 123 335 76 398 38 468-20M60 139 28 25 165 104 292 123 421 201" opacity=".2"/>
+      <g fill="#c99d50" opacity=".56">
+        <circle cx="28" cy="25" r="2"/><circle cx="60" cy="139" r="3"/>
+        <circle cx="165" cy="104" r="3"/><circle cx="225" cy="44" r="2"/>
+        <circle cx="335" cy="76" r="2"/><circle cx="398" cy="38" r="1.7"/>
+      </g>
+      <use href="#star" x="292" y="123" opacity=".65"/>
+      <use href="#star" transform="translate(126 61)scale(.65)" opacity=".48"/>
+      <use href="#star" transform="translate(369 162)scale(.5)" opacity=".55"/>
+    </g>
+    <pattern id="dots" width="177" height="151" patternUnits="userSpaceOnUse" fill="#d2aa67" stroke="none">
+      <circle cx="36" cy="62" r="1.6"/><circle cx="110" cy="27" r="1.2"/><circle cx="142" cy="110" r="1.4"/>
+      <circle cx="64" cy="138" r=".8"/><circle cx="31" cy="43" r=".8"/>
+    </pattern>
+    <linearGradient id="fade" x2="0" y2="1">
+      <stop offset=".66" stop-color="white"/><stop offset="1" stop-color="black"/>
+    </linearGradient>
+    <mask id="mask"><rect width="1440" height="720" fill="url(#fade)" stroke="none"/></mask>
+  </defs>
+  <g mask="url(#mask)">
+  <rect width="1440" height="720" fill="url(#dots)" opacity=".42"/>
+  <g transform="translate(720 640)" opacity=".19">
+    <circle r="620"/><circle r="611" stroke-width="8" stroke-dasharray="1 9"/>
+    <circle r="601"/><circle r="570" stroke-dasharray="3 12"/>
+    <path d="M-580-218-320-532 0-620 320-532 580-218"/>
+  </g>
+  <use href="#map"/><use href="#map" transform="translate(1440 0)scale(-1 1)"/>
+  <use href="#star" x="720" y="20" opacity=".62"/>
+  </g>
+</svg>

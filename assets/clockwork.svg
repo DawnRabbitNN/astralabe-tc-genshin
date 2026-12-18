@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260">
+  <defs>
+    <linearGradient id="gold" x2=".45" y2="1">
+      <stop stop-color="#fff2bd"/><stop offset=".36" stop-color="#efba71"/>
+      <stop offset=".62" stop-color="#fff2c5"/><stop offset="1" stop-color="#cc8557"/>
+    </linearGradient>
+    <linearGradient id="silk" x2=".3" y2="1">
+      <stop stop-color="#6277a2"/><stop offset=".6" stop-color="#31395e"/><stop offset="1" stop-color="#181f3f"/>
+    </linearGradient>
+    <radialGradient id="face">
+      <stop stop-color="#536f9f"/><stop offset="1" stop-color="#1e274f"/>
+    </radialGradient>
+    <path id="star" d="M0-10 2-2 9 0 2 2 0 10-2 2-9 0-2-2Z" fill="#fff1c3"/>
+    <g id="bow" stroke="#242443" stroke-width="2" stroke-linejoin="round">
+      <path d="M121 61Q79 79 67 146l-12-25-24 6q13-55 90-66Z" fill="url(#silk)"/>
+      <path d="M121 61Q76 71 40 123M114 67q-39 26-49 68" fill="none" stroke="#edbf8b"/>
+      <path d="M120 58Q67 1 52 22 39 42 45 74 51 99 120 68Z" fill="url(#silk)"/>
+      <path d="M119 58Q69 9 56 24 45 41 50 71 69 60 114 65" fill="none" stroke="url(#gold)" stroke-width="3"/>
+      <path d="M50 76q11 19 60-9-40-6-60 9Z" fill="#1a213d"/>
+      <path d="m111 61-42-19 13 10-19 3Z" fill="#222742" stroke="none"/>
+    </g>
+    <g id="mark">
+      <path d="M0-86l4 8-4 9-4-9z" fill="#fff0b3"/>
+      <circle cy="-61" r="1.9" fill="#e5b274"/>
+    </g>
+    <g id="gem" stroke="#f7cf84" stroke-width="2">
+      <path d="M0-16 12 0 0 16-12 0Z" fill="#78e6fb"/>
+      <path d="M0-13V0h-9Z" fill="white" stroke="none"/>
+      <path d="M0 13V0h9Z" fill="#3a74ba" stroke="none"/>
+    </g>
+  </defs>
+  <g transform="rotate(10 120 150)">
+    <path d="M120 7v67" stroke="#ffdfa3" stroke-width="2"/>
+    <circle cx="120" cy="45" r="29" stroke="#533b43" stroke-width="11" fill="none"/>
+    <circle cx="120" cy="45" r="29" stroke="url(#gold)" stroke-width="8" fill="none"/>
+    <g transform="translate(120 158)">
+      <circle r="96" fill="#273153" stroke="#ffefd1" stroke-width="5"/>
+      <circle r="91" stroke="url(#gold)" stroke-dasharray="12 5.87" stroke-width="10" fill="none"/>
+      <circle r="86" fill="url(#face)" stroke="url(#gold)" stroke-width="6"/>
+      <circle r="76" fill="none" stroke="#f3dca1" stroke-dasharray="1.6 6.36" stroke-width="6"/>
+      <circle r="68" fill="none" stroke="#efc687" stroke-width="2"/>
+      <use href="#mark"/><use href="#mark" transform="rotate(30)"/><use href="#mark" transform="rotate(60)"/>
+      <use href="#mark" transform="rotate(90)"/><use href="#mark" transform="rotate(120)"/><use href="#mark" transform="rotate(150)"/>
+      <use href="#mark" transform="rotate(180)"/><use href="#mark" transform="rotate(210)"/><use href="#mark" transform="rotate(240)"/>
+      <use href="#mark" transform="rotate(270)"/><use href="#mark" transform="rotate(300)"/><use href="#mark" transform="rotate(330)"/>
+      <g fill="none" stroke="#a9d4e7" opacity=".7">
+        <ellipse rx="55" ry="23" transform="rotate(-35)"/>
+        <ellipse rx="55" ry="23" transform="rotate(35)"/>
+        <circle r="42" stroke-dasharray="2 6"/>
+      </g>
+      <path d="m0-60 10 42 29-21-21 29 42 10-42 10 21 29-29-21L0 60l-10-42-29 21 21-29-42-10 42-10-21-29 29 21Z" fill="url(#gold)" stroke="#7f4a3e" stroke-width="1.2"/>
+      <path d="M0-46 7-7 46 0 7 7 0 46-7 7-46 0-7-7Z" fill="#a95838"/>
+      <circle r="17" fill="#263152" stroke="#ffecae" stroke-width="3"/>
+      <use href="#gem"/>
+    </g>
+    <use href="#bow"/><use href="#bow" transform="translate(240 0)scale(-1 1)"/>
+    <path d="m120 37 20 23-20 25-20-25z" fill="url(#gold)" stroke="#382947" stroke-width="2"/>
+    <use href="#gem" transform="translate(120 60)"/>
+  </g>
+  <use href="#star" x="29" y="119"/><use href="#star" x="208" y="60"/>
+  <use href="#star" x="197" y="213"/>
+</svg>

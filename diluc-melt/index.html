@@ -54,7 +54,7 @@
     }
     .wrap { width: min(1120px, 92%); margin: auto; }
     .row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-    .brand { display: flex; align-items: center; gap: 10px; color: var(--wine); font: bold 23px var(--numbers); }
+    .brand { text-decoration: none; display: flex; align-items: center; gap: 10px; color: var(--wine); font: bold 23px var(--numbers); }
     .brand svg { width: 36px; height: 36px; }
     header { min-height: 72px; }
     header button { color: #60493f; }
@@ -264,7 +264,7 @@
 
   <div class="wrap">
     <header class="row">
-      <div class="brand">
+      <a class="brand" href="https://dawnrabbitnn.github.io/astralabe-tc-genshin/" title="返回角色导航" aria-label="Astrolabe TC · 返回角色导航">
         <svg viewBox="0 0 40 40" aria-hidden="true">
           <g fill="none" stroke="currentColor">
             <circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="12"/>
@@ -274,7 +274,7 @@
           <path fill="#ffdd98" d="M20 13l3.5 7-3.5 7-3.5-7z"/>
         </svg>
         Astrolabe TC
-      </div>
+      </a>
       <button type="button" id="help" aria-haspopup="dialog">
         <svg class="icon" aria-hidden="true"><use href="#book"/></svg>计算说明
       </button>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 546 260" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="night" cx=".72" cy=".62" r=".79">
+      <stop stop-color="#a4cbe6"/><stop offset=".47" stop-color="#596698"/><stop offset="1" stop-color="#282646"/>
+    </radialGradient>
+    <path id="star" d="M0-9 2-2 7 0 2 2 0 9-2 2-7 0-2-2Z" fill="#ffdfad"/>
+    <g id="gear" stroke="currentColor" fill="none">
+      <circle r="46" stroke-width="9" stroke-dasharray="9.04 9.04"/>
+      <circle r="39" stroke-width="9"/><circle r="31" stroke-width="1.5"/><circle r="11" stroke-width="5"/>
+      <path d="M0-40v29m0 22v29M-40 0h29m22 0h29M-28-28l20 20m16 16 20 20m-56 0 20-20M8-8l20-20" stroke-width="5"/>
+    </g>
+    <g id="tower">
+      <path d="M-14 80V29l-4-5h6Q-12 12-3 9L0-5 3 9q9 3 9 15h6l-4 5v51Z"/>
+      <path stroke="#d7c2a8" d="M-4 33v8m8-8v8M-8 47v10m8-10v10m8-10v10" stroke-width="2"/>
+    </g>
+  </defs>
+  <path fill="url(#night)" d="M0 0h546v260H0z"/>
+  <g color="#e7ceaf" opacity=".24">
+    <use href="#gear" transform="translate(300 75) scale(1.5)"/>
+    <use href="#gear" transform="translate(527 144) scale(1.4)"/>
+    <use href="#gear" transform="translate(516 38) scale(.76)"/>
+  </g>
+  <g stroke="#fae1ae" fill="none" opacity=".68" stroke-width=".8">
+    <circle cx="396" cy="144" r="138"/><circle cx="396" cy="144" r="127" stroke-width="6" stroke-dasharray="1 6"/>
+    <circle cx="396" cy="144" r="118"/>
+    <path d="M0 54 76 29 164 55 248 27 303 85M483 0l26 52 37 20" opacity=".6"/>
+  </g>
+  <circle cx="396" cy="144" r="105" fill="#d8ecff" opacity=".38"/>
+  <path fill="#5e6392" d="M0 222v-34h47v11h45v-24h12v24h26v-20h28v21h47v-43h10v22h9v-10h26v26h210v-45h7v21h79v89H0Z"/>
+  <g fill="#393858">
+    <path d="M0 260v-75h40v23h100v-13h19v18h140v-24h200v-27h47v98Z"/>
+    <use href="#tower" x="165" y="173"/><use href="#tower" x="268" y="139"/><use href="#tower" x="535" y="130"/>
+    <path d="M142 206h136v9h-9v30h-7v-12a18 18 0 0 0-36 0v12h-6v-12a18 18 0 0 0-36 0v12h-6v-12q0-19-36-20Z"/>
+  </g>
+  <g fill="#25253f">
+    <path d="M0 234h240v-37h16v-17h13v23h63v34h148v-33h66v56H0Z"/>
+    <use href="#tower" x="110" y="195"/><use href="#tower" x="505" y="159"/>
+  </g>
+  <g color="#20213b"><use href="#gear" x="15" y="252"/><use href="#gear" x="547" y="239"/></g>
+  <use href="#star" x="76" y="29"/><use href="#star" x="248" y="27"/>
+  <use href="#star" x="238" y="140"/><use href="#star" x="509" y="52"/>
+  <path stroke="#ffe8b8" stroke-width="3" stroke-linecap="round" d="M164 55h.1m12-32h.1m44 54h.1m46-9h.1m228 24h.1M42 169h.1"/>
+</svg>

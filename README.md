@@ -2,7 +2,7 @@
 
 面向《原神》玩家的**角色定制化词条收益计算器与配队攻略合集**。
 
-**[在线使用迪卢克词条收益计算器 ↗](https://dawnrabbitnn.github.io/astralabe-tc-genshin/diluc-melt/)** · [下载离线版](https://github.com/DawnRabbitNN/astralabe-tc-genshin/raw/refs/heads/main/diluc-melt/index.html)
+**[项目主页 · 角色导航 ↗](https://dawnrabbitnn.github.io/astralabe-tc-genshin/)** · [迪卢克在线计算器](https://dawnrabbitnn.github.io/astralabe-tc-genshin/diluc-melt/) · [下载离线版](https://github.com/DawnRabbitNN/astralabe-tc-genshin/raw/refs/heads/main/diluc-melt/index.html)
 
 **迪卢克打融化，多一条精通还是多一条暴伤？吃到茜特菈莉二命的精通加成后，答案会变吗？**
 
