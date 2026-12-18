@@ -2,6 +2,8 @@
 
 面向《原神》玩家的**角色定制化词条收益计算器与配队攻略合集**。
 
+**[在线使用迪卢克词条收益计算器 ↗](https://dawnrabbitnn.github.io/astralabe-tc-genshin/diluc-melt/)** · [下载离线版](https://github.com/DawnRabbitNN/astralabe-tc-genshin/raw/refs/heads/main/diluc-melt/index.html)
+
 **迪卢克打融化，多一条精通还是多一条暴伤？吃到茜特菈莉二命的精通加成后，答案会变吗？**
 
 这类问题要放回具体的队伍里看。项目有意缩小角色覆盖范围，专门为每位核心角色和常用配队设计计算器。从角色解锁了哪些命星、拿着哪把武器，到队友的命座和圣遗物效果能否覆盖关键一击，尽量把影响词条取舍的条件都列出来。
@@ -16,7 +18,7 @@
 
 ## 魔女迪卢克词条收益计算器 · 合成台渡火分台
 
-**[下载迪卢克计算器](https://github.com/DawnRabbitNN/astralabe-tc-genshin/raw/refs/heads/main/diluc-melt/index.html)** · [查看源码](diluc-melt/index.html)
+[在线计算](https://dawnrabbitnn.github.io/astralabe-tc-genshin/diluc-melt/) · [下载离线版](https://github.com/DawnRabbitNN/astralabe-tc-genshin/raw/refs/heads/main/diluc-melt/index.html) · [查看源码](diluc-melt/index.html)
 
 默认示例取自 100 级迪卢克佩戴螭骨剑、搭配二命茜特菈莉和二命闲云（「2 茜 2 闲」）时的面板。快捷选项默认关闭，勾选前请先确认面板中已包含哪些增益。
 
@@ -46,7 +48,7 @@
 
 ## 使用方式
 
-1. 下载 [`diluc-melt/index.html`](diluc-melt/index.html)，用现代浏览器打开即可离线使用。
+1. [打开在线计算器](https://dawnrabbitnn.github.io/astralabe-tc-genshin/diluc-melt/)，无需安装。想离线使用时，可[下载单文件 HTML](https://github.com/DawnRabbitNN/astralabe-tc-genshin/raw/refs/heads/main/diluc-melt/index.html)，保存后用浏览器打开。
 2. 输入角色面板，只勾选本次攻击生效的命座和套装效果。点击「计算说明」可查看各项增益的填写方式。
 3. 点击「恢复示例」，将面板精通改为 100，再切换茜特菈莉二命，即可复现上面的对比。
 
