@@ -17,11 +17,11 @@ const characters = [
     name: '桑多涅',
     english: 'Sandrone',
     build: '星超导体系',
-    description: '计划分析极星辉域层数与精通收益',
+    description: '比较攻击、暴伤、星伤与精通的收益',
     background: 'assets/twilight.svg',
     portrait: 'assets/clockwork.svg',
     accent: '#424977',
-    href: ''
+    href: './sandrone/'
   }
 ];
 

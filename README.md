@@ -2,7 +2,7 @@
 
 面向《原神》玩家的**角色定制化词条收益计算器与配队攻略合集**。
 
-**[项目主页 · 角色导航 ↗](https://dawnrabbitnn.github.io/astralabe-tc-genshin/)** · [迪卢克在线计算器](https://dawnrabbitnn.github.io/astralabe-tc-genshin/diluc-melt/) · [下载离线版](https://github.com/DawnRabbitNN/astralabe-tc-genshin/raw/refs/heads/main/diluc-melt/index.html)
+**[项目主页 · 角色导航 ↗](https://dawnrabbitnn.github.io/astralabe-tc-genshin/)** · [迪卢克计算器](https://dawnrabbitnn.github.io/astralabe-tc-genshin/diluc-melt/) · [桑多涅计算器](https://dawnrabbitnn.github.io/astralabe-tc-genshin/sandrone/)
 
 **迪卢克打融化，多一条精通还是多一条暴伤？吃到茜特菈莉二命的精通加成后，答案会变吗？**
 
@@ -12,7 +12,7 @@
 
 - **按角色和配队定制**。围绕角色的主要输出方式设计乘区公式，把常用增益做成快捷选项，方便切换配置、比较结果。
 - **看清每一条属性的收益**。拆分武器特效、辅助命座和圣遗物套装提供的增益，观察同类属性叠加后，再多一条能带来多少提升。
-- **用浏览器就能算**。迪卢克计算器采用单文件 HTML，图表和贴纸都已内置，支持离线运行，无需安装 Node.js 或 Python。
+- **用浏览器就能算**。两款计算器均采用单文件 HTML，图表和贴纸都已内置，支持离线运行，无需安装 Node.js 或 Python。
 - **让页面也有角色特色**。为不同角色搭配专属配色、版式和背景贴纸，让关键数值和图表一眼就能看清。
 - **把计算结果用到实战里**。后续会结合排轴、操作心得和补强方案，讨论关键一击能吃到哪些增益，以及多投入一金会怎样影响输出和手感。
 
@@ -46,17 +46,24 @@
 
 在这组面板下，精通原本领先。队友提供 250 点精通后，再加一条精通的收益从 2.53% 降到 1.46%，暴伤反而更划算。**这个排序只适用于上述条件下的单次融化暴击**，不能直接推算包含暴击率的平均伤害或整轮输出。
 
-## 使用方式
+### 迪卢克计算器使用方式
 
 1. [打开在线计算器](https://dawnrabbitnn.github.io/astralabe-tc-genshin/diluc-melt/)，无需安装。想离线使用时，可[下载单文件 HTML](https://github.com/DawnRabbitNN/astralabe-tc-genshin/raw/refs/heads/main/diluc-melt/index.html)，保存后用浏览器打开。
 2. 输入角色面板，只勾选本次攻击生效的命座和套装效果。点击「计算说明」可查看各项增益的填写方式。
 3. 点击「恢复示例」，将面板精通改为 100，再切换茜特菈莉二命，即可复现上面的对比。
 
+## 桑多涅 · 星超导词条收益计算器
+
+[在线计算](https://dawnrabbitnn.github.io/astralabe-tc-genshin/sandrone/) · [下载离线版](https://github.com/DawnRabbitNN/astralabe-tc-genshin/raw/refs/heads/main/sandrone/index.html) · [查看公式与示例](sandrone/README.md)
+
+固定星伤和精通增伤在同一个乘区相加。默认面板下，增加 5% 星伤对单次暴击的提升为 **1.443%**，增加 19.8 点精通的提升为 **1.435%**。切换奥黛塔与八重的命座增益，可以观察两者的收益如何变化。
+
 ## 更新计划（Roadmap）
 
 - [x] 发布**迪卢克（魔女融化 / 蒸发）**词条收益计算器 Web 初版。
 - [ ] 为迪卢克计算器补全命之座与命星触发条件、常用武器和辅助配置预设。
-- [ ] 制作**桑多涅（Sandrone）与星超导体系**专属计算器，计划分析极星辉域层数、星烁基础提升和精通稀释。
+- [x] 发布**桑多涅（星超导）**词条收益计算器初版。
+- [ ] 为桑多涅补充极星辉域层数与星烁基础提升等配置。
 - [ ] 加入可缩放的反应收益曲线，对比星超导、月曜、激化、融化与蒸发体系。
 - [ ] 为更多角色设计专属主题，优化页面布局、图表与背景装饰。
 - [ ] 收录各角色的**排轴攻略、实战心得（Tips）与补强（加金）优先级**，分享出场顺序、技能衔接、增益覆盖和不同投入方案。
